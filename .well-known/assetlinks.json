@@ -1,1 +1,15 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.alimubashar000.twa",
+      "sha256_cert_fingerprints": [
+        "0D:1C:76:2B:1B:55:68:29:C3:41:DC:FA:0F:53:76:8D:D8:00:4B:76:CE:13:1C:F5:01:19:14:0F:3E:84:FB:68"
+      ]
+    }
+  }
+]
